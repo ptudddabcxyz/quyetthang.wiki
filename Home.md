@@ -8,4 +8,4 @@
 | Mai Văn Thu         | 51203685 |
 | Nguyễn Thanh Vinh   | 51204546 |
 | Đặng Minh Việt      | 51204488 |
-| Nguyễn Quanh Vinh   | 51204543 |
+| Nguyễn Quang Vinh   | 51204543 |
